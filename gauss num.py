@@ -19,3 +19,4 @@ for i in range(3):
 else:
     print(f"YOU LOSS , the number is {random_num}")
 print("hello game")
+print"hello"
