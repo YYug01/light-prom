@@ -1,10 +1,11 @@
-print("hello yug !!")
 import random
 
+# options to user
 random_num=random.randint(1,50)
-print("gauss the number between (1-50) ")
-print ("you have three chances!  ")
+print("Gauss the number between (1-50) ")
+print ("You have three chances!  ")
 
+# loops
 for i in range(3):
     gauss_num =input(f"attempt {i+1} - Enter your gauss: ") 
     gauss = int(gauss_num)
