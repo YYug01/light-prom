@@ -18,5 +18,4 @@ for i in range(3):
         print("TOO HIGH , Try lower ")
 else:
     print(f"YOU LOSS , the number is {random_num}")
-print("hello game")
-print"hello"
+print("Game Over! ")
